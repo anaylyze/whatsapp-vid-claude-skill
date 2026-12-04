@@ -1,0 +1,20 @@
+# Test chat: original script
+title: Jab woh bole "main theek hu" 🙂
+contact: Meri Jaan ❤️
+avatar: 👸
+time: 9:12 PM
+
+them: Kya kar rahe ho
+me: Kuch nahi, match dekh raha hu
+them: Achha
+them: Dekho dekho
+them: Main toh bas aise hi puch rahi thi 🙂
+me: Sab theek hai na?
+them: Haan bilkul
+them: Main kyu naraz hongi 🙂
+pause: 0.8
+me: TV band kar diya 😭
+them: Arre kyu? Dekho na
+them: Last over chal raha hoga 🙂
+pause: 0.6
+me: India jeet gaya ya haar gaya, ab kabhi pata nahi chalega 😭

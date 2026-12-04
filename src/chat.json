@@ -1,0 +1,132 @@
+{
+  "title": "Jab woh bole \"main theek hu\" 🙂",
+  "caption": [],
+  "contact": "Meri Jaan ❤️",
+  "avatar": "👸",
+  "status": "online",
+  "music": null,
+  "musicVolume": 0.25,
+  "frames": 828,
+  "messages": [
+    {
+      "who": "them",
+      "text": "Kya kar rahe ho",
+      "deleted": false,
+      "typeAt": 30,
+      "at": 59,
+      "readAt": 80,
+      "time": "9:12 PM",
+      "first": true
+    },
+    {
+      "who": "me",
+      "text": "Kuch nahi, match dekh raha hu",
+      "deleted": false,
+      "typeAt": 78,
+      "at": 128,
+      "readAt": 149,
+      "time": "9:12 PM",
+      "first": true
+    },
+    {
+      "who": "them",
+      "text": "Achha",
+      "deleted": false,
+      "typeAt": 156,
+      "at": 177,
+      "readAt": 198,
+      "time": "9:12 PM",
+      "first": true
+    },
+    {
+      "who": "them",
+      "text": "Dekho dekho",
+      "deleted": false,
+      "typeAt": 190,
+      "at": 215,
+      "readAt": 236,
+      "time": "9:13 PM",
+      "first": false
+    },
+    {
+      "who": "them",
+      "text": "Main toh bas aise hi puch rahi thi 🙂",
+      "deleted": false,
+      "typeAt": 232,
+      "at": 279,
+      "readAt": 300,
+      "time": "9:13 PM",
+      "first": false
+    },
+    {
+      "who": "me",
+      "text": "Sab theek hai na?",
+      "deleted": false,
+      "typeAt": 312,
+      "at": 345,
+      "readAt": 366,
+      "time": "9:13 PM",
+      "first": true
+    },
+    {
+      "who": "them",
+      "text": "Haan bilkul",
+      "deleted": false,
+      "typeAt": 366,
+      "at": 391,
+      "readAt": 412,
+      "time": "9:14 PM",
+      "first": true
+    },
+    {
+      "who": "them",
+      "text": "Main kyu naraz hongi 🙂",
+      "deleted": false,
+      "typeAt": 408,
+      "at": 443,
+      "readAt": 464,
+      "time": "9:14 PM",
+      "first": false
+    },
+    {
+      "who": "me",
+      "text": "TV band kar diya 😭",
+      "deleted": false,
+      "typeAt": 490,
+      "at": 525,
+      "readAt": 546,
+      "time": "9:14 PM",
+      "first": true
+    },
+    {
+      "who": "them",
+      "text": "Arre kyu? Dekho na",
+      "deleted": false,
+      "typeAt": 546,
+      "at": 578,
+      "readAt": 599,
+      "time": "9:15 PM",
+      "first": true
+    },
+    {
+      "who": "them",
+      "text": "Last over chal raha hoga 🙂",
+      "deleted": false,
+      "typeAt": 599,
+      "at": 637,
+      "readAt": 658,
+      "time": "9:15 PM",
+      "first": false
+    },
+    {
+      "who": "me",
+      "text": "India jeet gaya ya haar gaya, ab kabhi pata nahi chalega 😭",
+      "deleted": false,
+      "typeAt": 681,
+      "at": 735,
+      "readAt": 756,
+      "time": "9:15 PM",
+      "first": true
+    }
+  ]
+}
